@@ -33,3 +33,10 @@ Then visit `http://localhost:8000`.
 - `index.html` — page structure and content
 - `styles.css` — responsive visual design
 - `script.js` — mobile navigation and current-year footer
+
+
+### Profile photograph
+The hero portrait is stored at `assets/courage-adaghe.webp`. Keep this file and its path when updating the site.
+
+### ACO brand asset
+The ACO Digital transparent logo is stored at `assets/aco-digital-logo.png` and is used in the ACO brand section.
